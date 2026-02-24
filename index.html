@@ -48,7 +48,7 @@
       font-family: 'Courier New', Courier, monospace;
     }
 
-    .circle-img {
+    #circle-img {
   width: 150px;  
   height: 150px;  
   border-radius: 50%;
@@ -87,9 +87,9 @@
                 <!-- file upload -->
                 <div class="col-md-6">
                     <form style="margin-left: 200px;">
-                        <img class="circle-img" src="https://i.pinimg.com/1200x/83/bc/8b/83bc8b88cf6bc4b4e04d153a418cde62.jpg"><br><br>
+                        <img id="circle-img" src="https://i.pinimg.com/1200x/83/bc/8b/83bc8b88cf6bc4b4e04d153a418cde62.jpg"><br><br>
                          <input type="file" id="fileInput" placeholder="Choose file" accept="image/*"><br>
-                        <button class="btn btn-primary" type="button" onclick="uploadPicture()">Upload Picture</button>
+                        <button class="btn btn-primary" type="button" onclick="uploadPicture(); console.log('Button clicked');">Upload Picture</button>
                     </form>
                 </div>
                 <!-- registration -->
